@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Easy Artisan Homemade Bread 🍞 — Premium Recipe Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#fbf6ee;
+  --warm:#f4ead4;
+  --sand:#e6d4ad;
+  --tan:#d4b87a;
+  --honey:#c89438;
+  --caramel:#a86b1a;
+  --crust:#7a4a16;
+  --dark:#2a1d0b;
+  --char:#3a2c1a;
+  --muted:#8a7355;
+  --line:#dfd0ab;
+  --rust:#b04e1f;
+  --olive:#6d7d3e;
+  --sage:#8a9e6f;
+  --paper:#fdfaf3;
+  --tip-bg:#fef6e4;
+  --r:14px;
+  --r-sm:10px;
+  --r-lg:18px;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--cream);
+  background-image:
+    radial-gradient(ellipse 70% 40% at 10% 5%, rgba(200,148,56,.1) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 90% 95%, rgba(122,74,22,.06) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 30% at 50% 50%, rgba(244,234,212,.4) 0%, transparent 70%);
+  color:var(--char);
+  line-height:1.65;
+  min-height:100vh;
+}
+
+.page{max-width:920px;margin:0 auto;padding:24px 20px 60px}
+
+/* ═══ HERO ═══ */
+.hero{
+  position:relative;
+  padding:60px 28px 72px;
+  text-align:center;
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at top, rgba(244,234,212,.6), rgba(251,246,238,1) 70%),
+    var(--cream);
+  border:1.5px solid var(--sand);
+  box-shadow:0 12px 48px rgba(122,74,22,.1);
+  margin-bottom:36px;
+}
+.hero::before{
+  content:'';
+  position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(45deg, transparent, transparent 25px, rgba(200,148,56,.04) 25px, rgba(200,148,56,.04) 26px),
+    repeating-linear-gradient(-45deg, transparent, transparent 25px, rgba(122,74,22,.025) 25px, rgba(122,74,22,.025) 26px);
+  pointer-events:none;
+}
+.hero-content{position:relative;z-index:1}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 18px;border-radius:999px;
+  background:linear-gradient(135deg,var(--honey),var(--caramel));
+  color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  margin-bottom:22px;
+  box-shadow:0 4px 16px rgba(168,107,26,.3);
+}
+.hero h1{
+  font-family:'Fraunces',serif;
+  font-size:clamp(2.5rem,7vw,4.6rem);
+  font-weight:900;line-height:1.02;
+  color:var(--dark);letter-spacing:-.02em;
+  font-variation-settings:"opsz" 144;
+}
+.hero h1 em{
+  font-style:italic;font-weight:500;
+  color:var(--caramel);
+  background:linear-gradient(135deg,var(--honey),var(--caramel));
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.hero-emoji{
+  display:inline-block;font-size:2.4rem;
+  vertical-align:middle;margin:0 6px;
+  filter:drop-shadow(0 4px 8px rgba(168,107,26,.25));
+}
+.hero-sub{
+  font-size:1.1rem;font-weight:400;color:var(--muted);
+  margin-top:18px;max-width:600px;margin-left:auto;margin-right:auto;
+  font-style:italic;
+}
+.hero-flourish{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  margin-top:26px;
+  font-size:1.4rem;
+}
+.hero-flourish span{flex:0 0 80px;height:1px;background:var(--tan)}
+
+/* ═══ META STRIP ═══ */
+.meta-strip{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:12px;
+  margin-bottom:48px;
+}
+.meta-card{
+  background:#fff;
+  border:1.5px solid var(--sand);
+  border-radius:var(--r);
+  padding:18px 12px;text-align:center;
+  position:relative;overflow:hidden;
+  box-shadow:0 4px 14px rgba(122,74,22,.06);
+  transition:transform .2s;
+}
+.meta-card:hover{transform:translateY(-3px)}
+.meta-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--honey),var(--tan));
+}
+.meta-card.featured{background:linear-gradient(135deg,#a86b1a,#7a4a16)}
+.meta-card.featured::before{background:#f0d68a}
+.meta-emoji{font-size:1.8rem;display:block;margin-bottom:6px;line-height:1}
+.meta-label{
+  font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--muted);display:block;margin-bottom:4px;
+}
+.meta-card.featured .meta-label{color:rgba(255,255,255,.8)}
+.meta-value{
+  font-family:'Fraunces',serif;font-size:1.05rem;font-weight:600;
+  color:var(--dark);display:block;
+}
+.meta-card.featured .meta-value{color:#fff}
+
+/* ═══ SECTION HEADERS ═══ */
+.section{margin-bottom:44px}
+.section-head{
+  display:flex;align-items:center;gap:18px;
+  margin-bottom:24px;
+  padding-bottom:14px;
+  border-bottom:2px solid var(--sand);
+  position:relative;
+}
+.section-head::after{
+  content:'';position:absolute;bottom:-2px;left:0;
+  width:80px;height:2px;
+  background:linear-gradient(90deg,var(--honey),var(--caramel));
+}
+.section-icon{
+  font-size:2.4rem;line-height:1;
+  filter:drop-shadow(0 4px 8px rgba(168,107,26,.2));
+}
+.section-head h2{
+  font-family:'Fraunces',serif;
+  font-size:clamp(1.6rem,3.5vw,2rem);
+  font-weight:700;color:var(--dark);
+  letter-spacing:-.01em;flex:1;
+}
+.section-head .time-pill{
+  background:var(--warm);color:var(--crust);
+  padding:5px 14px;border-radius:999px;
+  font-size:.78rem;font-weight:700;
+  border:1px solid var(--tan);
+  white-space:nowrap;
+}
+
+/* ═══ INGREDIENTS ═══ */
+.ingredients-block{
+  background:#fff;
+  border:1.5px solid var(--sand);
+  border-radius:var(--r);
+  padding:0;overflow:hidden;
+  box-shadow:0 6px 24px rgba(122,74,22,.07);
+}
+.ing-section{
+  padding:18px 24px 6px;
+  background:linear-gradient(180deg,var(--warm),#fff);
+  border-bottom:1.5px solid var(--line);
+}
+.ing-section h3{
+  font-family:'Fraunces',serif;font-size:1.1rem;font-weight:600;
+  color:var(--crust);display:flex;align-items:center;gap:10px;
+  margin-bottom:8px;
+}
+.ing-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  padding:0;
+}
+.ing-row{
+  display:grid;grid-template-columns:40px 1fr auto;
+  align-items:center;gap:12px;
+  padding:14px 24px;
+  border-bottom:1px dashed var(--line);
+  border-right:1px dashed var(--line);
+}
+.ing-row:nth-child(2n){border-right:none}
+.ing-row:nth-last-child(-n+2){border-bottom:none}
+.ing-icon{
+  font-size:1.4rem;text-align:center;
+  filter:drop-shadow(0 2px 4px rgba(168,107,26,.15));
+}
+.ing-text{font-size:.92rem;color:var(--char)}
+.ing-text small{display:block;color:var(--muted);font-size:.74rem;margin-top:2px}
+.ing-measure{
+  text-align:right;
+  font-family:'Fraunces',serif;
+  white-space:nowrap;
+}
+.ing-measure strong{
+  display:block;font-size:1rem;font-weight:600;color:var(--dark);
+}
+.ing-measure span{
+  display:block;font-size:.72rem;color:var(--muted);
+  font-family:'Inter',sans-serif;font-weight:500;
+  margin-top:1px;
+}
+
+/* ═══ STEP CARDS ═══ */
+.step-card{
+  background:#fff;
+  border:1.5px solid var(--sand);
+  border-radius:var(--r);
+  overflow:hidden;
+  box-shadow:0 6px 24px rgba(122,74,22,.07);
+}
+.step-list{padding:0}
+.step-item{
+  display:grid;grid-template-columns:60px 1fr;
+  gap:18px;padding:20px 24px;
+  border-bottom:1px solid var(--line);
+}
+.step-item:last-child{border-bottom:none}
+.step-icon-wrap{
+  width:56px;height:56px;border-radius:14px;
+  background:linear-gradient(135deg,var(--warm),#fff);
+  border:1.5px solid var(--sand);
+  display:grid;place-items:center;
+  font-size:1.7rem;flex-shrink:0;
+  box-shadow:inset 0 -3px 8px rgba(168,107,26,.08);
+}
+.step-content{flex:1}
+.step-num{
+  font-family:'Inter',sans-serif;
+  font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--caramel);margin-bottom:5px;
+}
+.step-title{
+  font-family:'Fraunces',serif;
+  font-size:1.08rem;font-weight:600;color:var(--dark);
+  margin-bottom:6px;
+}
+.step-body{font-size:.93rem;color:var(--char);line-height:1.6}
+.step-body strong{color:var(--dark);font-weight:700}
+.step-body em.highlight{
+  background:linear-gradient(180deg,transparent 55%,var(--warm) 55%);
+  font-style:normal;font-weight:600;padding:0 3px;
+}
+
+/* ═══ CHEF TIPS ═══ */
+.tip{
+  display:flex;gap:14px;align-items:flex-start;
+  padding:16px 20px;margin:16px 0;
+  border-radius:var(--r-sm);
+  border-left:4px solid;
+  position:relative;
+}
+.tip-icon{
+  font-size:1.4rem;flex-shrink:0;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.1));
+}
+.tip-content{flex:1}
+.tip-label{
+  font-family:'Inter',sans-serif;
+  font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  display:block;margin-bottom:4px;
+}
+.tip-text{font-size:.88rem;line-height:1.55}
+
+.tip.chef{background:linear-gradient(135deg,#fef6e4,#fdf0d2);border-color:var(--honey)}
+.tip.chef .tip-label{color:var(--caramel)}
+.tip.chef .tip-text{color:var(--crust)}
+
+.tip.warn{background:linear-gradient(135deg,#fbeee4,#f8e0cb);border-color:var(--rust)}
+.tip.warn .tip-label{color:var(--rust)}
+.tip.warn .tip-text{color:#6b3015}
+
+.tip.idea{background:linear-gradient(135deg,#f0f4e0,#e8edd1);border-color:var(--olive)}
+.tip.idea .tip-label{color:var(--olive)}
+.tip.idea .tip-text{color:#3d4a16}
+
+.tip.fire{background:linear-gradient(135deg,#fae0d0,#f7cdb0);border-color:#c5521e}
+.tip.fire .tip-label{color:#9a3f15}
+.tip.fire .tip-text{color:#6b2c10}
+
+/* ═══ VISUAL CHECK CARDS ═══ */
+.check-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin:18px 0;
+}
+.check-card{
+  background:linear-gradient(135deg,#fff,var(--paper));
+  border:1.5px solid var(--sand);
+  border-radius:var(--r-sm);
+  padding:16px 14px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.check-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--honey),var(--tan));
+}
+.check-emoji{font-size:1.8rem;display:block;margin-bottom:6px;line-height:1}
+.check-label{
+  font-size:.64rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--caramel);display:block;margin-bottom:6px;
+}
+.check-desc{font-size:.82rem;color:var(--char);line-height:1.45}
+
+/* ═══ TEMPERATURE BADGE ═══ */
+.temp-badge{
+  display:inline-flex;align-items:center;gap:5px;
+  background:linear-gradient(135deg,#c5521e,#9a3f15);
+  color:#fff;padding:4px 12px;border-radius:999px;
+  font-weight:700;font-size:.84rem;
+  vertical-align:middle;margin:0 3px;
+  box-shadow:0 3px 10px rgba(197,82,30,.35);
+}
+
+/* ═══ DIVIDER ═══ */
+.divider{
+  display:flex;align-items:center;justify-content:center;gap:18px;
+  margin:40px 0;
+}
+.divider-line{flex:0 0 80px;height:1px;background:linear-gradient(90deg,transparent,var(--tan),transparent)}
+.divider-icon{font-size:1.3rem;opacity:.7}
+
+/* ═══ YOUTUBE SECTION ═══ */
+.yt-section{
+  background:linear-gradient(135deg,#2a1d0b,#3a2c1a);
+  border-radius:var(--r-lg);
+  padding:36px 28px;
+  color:#fff;
+  position:relative;overflow:hidden;
+  margin:48px 0;
+}
+.yt-section::before{
+  content:'';position:absolute;top:-50%;right:-20%;
+  width:60%;height:200%;
+  background:radial-gradient(circle,rgba(200,148,56,.15),transparent 60%);
+  pointer-events:none;
+}
+.yt-head{
+  display:flex;align-items:center;gap:14px;
+  margin-bottom:6px;position:relative;z-index:1;
+}
+.yt-head h2{
+  font-family:'Fraunces',serif;font-size:1.8rem;font-weight:700;color:#fff;
+}
+.yt-icon{font-size:2rem}
+.yt-sub{
+  color:rgba(255,255,255,.65);font-size:.92rem;
+  margin-bottom:24px;position:relative;z-index:1;
+  font-style:italic;
+}
+.yt-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;
+  position:relative;z-index:1;
+}
+.yt-card{
+  display:flex;gap:14px;align-items:center;
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:var(--r-sm);
+  padding:16px 18px;
+  text-decoration:none;
+  transition:all .25s;
+  backdrop-filter:blur(8px);
+}
+.yt-card:hover{
+  background:rgba(255,255,255,.13);
+  border-color:rgba(240,214,138,.35);
+  transform:translateX(3px);
+}
+.yt-thumb{
+  width:54px;height:54px;flex-shrink:0;
+  border-radius:10px;
+  background:linear-gradient(135deg,#ff3b30,#c5141c);
+  display:grid;place-items:center;
+  font-size:1.5rem;color:#fff;
+  box-shadow:0 4px 14px rgba(255,59,48,.4);
+}
+.yt-body{flex:1;min-width:0}
+.yt-tag{
+  font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:#f0d68a;display:block;margin-bottom:3px;
+}
+.yt-title{
+  font-family:'Fraunces',serif;font-size:1rem;font-weight:600;color:#fff;
+  margin-bottom:3px;line-height:1.3;
+}
+.yt-meta{font-size:.74rem;color:rgba(255,255,255,.55);font-style:italic}
+
+/* ═══ MISTAKES SECTION ═══ */
+.mistakes-block{
+  background:#fff;
+  border:1.5px solid var(--sand);
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  box-shadow:0 8px 32px rgba(122,74,22,.1);
+}
+.mistakes-header{
+  background:linear-gradient(135deg,#2a1d0b,#5a3a18);
+  padding:24px 28px;
+  display:flex;align-items:center;gap:14px;
+  color:#fff;position:relative;overflow:hidden;
+}
+.mistakes-header::before{
+  content:'❌';position:absolute;right:-10px;top:-20px;
+  font-size:7rem;opacity:.06;
+}
+.mistakes-header h2{
+  font-family:'Fraunces',serif;font-size:1.5rem;font-weight:700;color:#fff;
+  position:relative;z-index:1;
+}
+.mistakes-header-icon{font-size:1.8rem;position:relative;z-index:1}
+.mistakes-list{padding:0}
+.mistake-item{
+  display:grid;grid-template-columns:60px 1fr;
+  gap:16px;padding:20px 24px;
+  border-bottom:1px solid var(--line);
+  align-items:flex-start;
+}
+.mistake-item:last-child{border-bottom:none}
+.mistake-icon{
+  width:48px;height:48px;border-radius:50%;
+  background:linear-gradient(135deg,#fbeee4,#f8e0cb);
+  border:1.5px solid var(--rust);
+  display:grid;place-items:center;font-size:1.3rem;
+  flex-shrink:0;
+}
+.mistake-content h4{
+  font-family:'Fraunces',serif;font-size:1.05rem;font-weight:600;color:var(--rust);
+  margin-bottom:5px;display:flex;align-items:center;gap:8px;
+}
+.mistake-cause{font-size:.85rem;color:var(--muted);margin-bottom:8px;font-style:italic}
+.mistake-fix{
+  background:linear-gradient(135deg,#f0f4e0,#e8edd1);
+  border-left:3px solid var(--olive);
+  padding:10px 14px;border-radius:0 8px 8px 0;
+  font-size:.85rem;color:#3d4a16;
+}
+.mistake-fix strong{color:var(--olive);font-weight:700;margin-right:5px}
+
+/* ═══ CLOSING ═══ */
+.closing{
+  text-align:center;padding:44px 28px;
+  background:linear-gradient(135deg,var(--warm),var(--cream));
+  border:1.5px solid var(--sand);
+  border-radius:var(--r-lg);
+  position:relative;overflow:hidden;
+  margin-top:48px;
+}
+.closing::before,.closing::after{
+  content:'';position:absolute;
+  width:120px;height:120px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,148,56,.15),transparent 70%);
+}
+.closing::before{top:-40px;left:-40px}
+.closing::after{bottom:-40px;right:-40px}
+.closing-inner{position:relative;z-index:1}
+.closing-emoji{font-size:3rem;display:block;margin-bottom:14px;line-height:1}
+.closing-quote{
+  font-family:'Fraunces',serif;
+  font-size:clamp(1.15rem,3vw,1.55rem);
+  font-style:italic;font-weight:500;
+  color:var(--crust);line-height:1.5;
+  margin-bottom:16px;
+}
+.closing-quote strong{color:var(--caramel);font-style:normal;font-weight:700}
+.closing-sub{
+  font-size:.86rem;color:var(--muted);
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  flex-wrap:wrap;
+}
+.closing-sub span{display:inline-flex;align-items:center;gap:5px}
+
+/* ═══ RESPONSIVE ═══ */
+@media(max-width:680px){
+  .meta-strip{grid-template-columns:repeat(3,1fr)}
+  .meta-card:nth-child(4),.meta-card:nth-child(5){grid-column:span 1}
+  .meta-card:nth-child(4){grid-column:1/3}
+  .meta-card:nth-child(5){grid-column:3/4}
+  .ing-grid{grid-template-columns:1fr}
+  .ing-row{border-right:none}
+  .ing-row:nth-last-child(2){border-bottom:1px dashed var(--line)}
+  .check-grid{grid-template-columns:1fr}
+  .yt-grid{grid-template-columns:1fr}
+  .step-item{grid-template-columns:48px 1fr;gap:12px}
+  .step-icon-wrap{width:44px;height:44px;font-size:1.4rem}
+}
+
+/* ═══ ANIMATIONS ═══ */
+@keyframes rise{
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.section,.hero,.meta-strip,.yt-section,.mistakes-block,.closing{
+  animation:rise .6s ease both;
+}
+.meta-strip{animation-delay:.1s}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="hero-tag">🌾 Bakery Series · Recipe No. 01</span>
+      <h1>Easy Artisan <em>Homemade Bread</em><br><span class="hero-emoji">🍞</span></h1>
+      <p class="hero-sub">A crusty golden loaf with a soft, airy crumb — made in your own kitchen with four humble ingredients and a little patience.</p>
+      <div class="hero-flourish">
+        <span></span>
+        <em>🌾 ✨ 🥖</em>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══════════════ META STRIP ═══════════════ -->
+  <div class="meta-strip">
+    <div class="meta-card">
+      <span class="meta-emoji">⏱️</span>
+      <span class="meta-label">Prep</span>
+      <span class="meta-value">15 min</span>
+    </div>
+    <div class="meta-card">
+      <span class="meta-emoji">🌡️</span>
+      <span class="meta-label">Rise</span>
+      <span class="meta-value">2 hrs</span>
+    </div>
+    <div class="meta-card">
+      <span class="meta-emoji">🔥</span>
+      <span class="meta-label">Bake</span>
+      <span class="meta-value">40 min</span>
+    </div>
+    <div class="meta-card featured">
+      <span class="meta-emoji">🍞</span>
+      <span class="meta-label">Yield</span>
+      <span class="meta-value">1 Loaf</span>
+    </div>
+    <div class="meta-card">
+      <span class="meta-emoji">⭐</span>
+      <span class="meta-label">Level</span>
+      <span class="meta-value">Beginner</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════ INGREDIENTS ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">🍞</span>
+      <h2>Ingredients</h2>
+      <span class="time-pill">🛒 4 staples</span>
+    </div>
+
+    <div class="ingredients-block">
+      <div class="ing-section">
+        <h3>🌾 The Foundation</h3>
+      </div>
+      <div class="ing-grid">
+        <div class="ing-row">
+          <span class="ing-icon">🌾</span>
+          <span class="ing-text">Bread flour <small>or all-purpose flour</small></span>
+          <div class="ing-measure"><strong>3¼ cups</strong><span>430 g</span></div>
+        </div>
+        <div class="ing-row">
+          <span class="ing-icon">🫙</span>
+          <span class="ing-text">Instant yeast <small>or active dry</small></span>
+          <div class="ing-measure"><strong>2 tsp</strong><span>7 g</span></div>
+        </div>
+        <div class="ing-row">
+          <span class="ing-icon">🧂</span>
+          <span class="ing-text">Fine sea salt</span>
+          <div class="ing-measure"><strong>2 tsp</strong><span>12 g</span></div>
+        </div>
+        <div class="ing-row">
+          <span class="ing-icon">💧</span>
+          <span class="ing-text">Warm water <small>105–110°F / 40–43°C</small></span>
+          <div class="ing-measure"><strong>1½ cups</strong><span>360 ml</span></div>
+        </div>
+        <div class="ing-row">
+          <span class="ing-icon">🫒</span>
+          <span class="ing-text">Olive oil <small>optional, for richness</small></span>
+          <div class="ing-measure"><strong>1 tbsp</strong><span>15 ml</span></div>
+        </div>
+        <div class="ing-row">
+          <span class="ing-icon">🌽</span>
+          <span class="ing-text">Cornmeal <small>for dusting</small></span>
+          <div class="ing-measure"><strong>1 tbsp</strong><span>10 g</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip chef">
+      <span class="tip-icon">👨‍🍳</span>
+      <div class="tip-content">
+        <span class="tip-label">Chef's Note</span>
+        <p class="tip-text"><strong>Bread flour is best</strong> for an artisan loaf — its higher protein creates a chewier crumb and stronger structure. All-purpose works too, but the texture will be softer and less rustic.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <span class="divider-line"></span>
+    <span class="divider-icon">🌾</span>
+    <span class="divider-line"></span>
+  </div>
+
+  <!-- ═══════════════ STEP 1 — MIXING ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">🥣</span>
+      <h2>Step 1 — Mixing the Dough</h2>
+      <span class="time-pill">⏱️ 5 min</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">💧</div>
+          <div class="step-content">
+            <div class="step-num">Action 1.1 · Activate the Yeast</div>
+            <div class="step-title">Warm Water + Yeast = Magic</div>
+            <p class="step-body">In a large mixing bowl, combine the <strong>warm water</strong> and <strong>yeast</strong>. Stir gently and rest for <em class="highlight">5 minutes</em> until you see a soft foam on the surface. This confirms your yeast is alive and ready to work.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">🥣</div>
+          <div class="step-content">
+            <div class="step-num">Action 1.2 · Add the Dry</div>
+            <div class="step-title">Flour, Salt &amp; Optional Olive Oil</div>
+            <p class="step-body">Add the <strong>salt</strong> directly to the flour, then add the flour mixture to the bowl <em class="highlight">one cup at a time</em>. Drizzle in the olive oil. Stir with a wooden spoon until a shaggy, rough dough forms — no need for perfection at this stage.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">🔄</div>
+          <div class="step-content">
+            <div class="step-num">Action 1.3 · Combine</div>
+            <div class="step-title">Bring It Together</div>
+            <p class="step-body">Continue mixing until all the flour is moistened. The dough should look <strong>messy and shaggy</strong> — that is exactly right. If a few dry bits remain, drizzle in a teaspoon of warm water at a time.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip warn">
+      <span class="tip-icon">⚠️</span>
+      <div class="tip-content">
+        <span class="tip-label">Important — Water Temperature</span>
+        <p class="tip-text">Water above <strong>115°F kills yeast instantly</strong>. Below 95°F keeps it dormant. Aim for warm-bath temperature — comfortable on your wrist, never hot. A $10 instant-read thermometer eliminates the guesswork forever.</p>
+      </div>
+    </div>
+
+    <div class="tip idea">
+      <span class="tip-icon">💡</span>
+      <div class="tip-content">
+        <span class="tip-label">Beginner-Friendly Note</span>
+        <p class="tip-text">Don't worry if your dough looks ugly right now. Bread dough always looks rough and unappealing at this stage. The transformation happens in the next step.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STEP 2 — KNEADING ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">✋</span>
+      <h2>Step 2 — Kneading</h2>
+      <span class="time-pill">⏱️ 8–10 min</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">🪵</div>
+          <div class="step-content">
+            <div class="step-num">Action 2.1 · Transfer</div>
+            <div class="step-title">Lightly Floured Surface</div>
+            <p class="step-body">Turn the dough out onto a <strong>lightly floured countertop</strong>. Dust your hands with a little flour. Keep the flour minimal — a slightly sticky dough makes a softer loaf.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">💪</div>
+          <div class="step-content">
+            <div class="step-num">Action 2.2 · The Kneading Motion</div>
+            <div class="step-title">Push, Fold, Turn</div>
+            <p class="step-body"><strong>Push</strong> the dough away from you with the heel of your hand. <strong>Fold</strong> it back toward you. <strong>Rotate</strong> 90° and repeat. Develop a rhythm — push, fold, turn, push, fold, turn. Knead for <em class="highlight">8 to 10 minutes</em>.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">✨</div>
+          <div class="step-content">
+            <div class="step-num">Action 2.3 · Feel the Transformation</div>
+            <div class="step-title">How It Should Feel</div>
+            <p class="step-body">By minute 8, the dough should feel <strong>smooth, elastic, and slightly tacky</strong> — like soft baby skin. When you poke it, the indent should slowly spring back. The surface looks shiny and unified, no longer rough or shaggy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Fraunces',serif;font-size:1.1rem;color:var(--crust);margin:20px 0 10px;display:flex;align-items:center;gap:8px;">👁️ Visual Cues — Is It Ready?</h3>
+    <div class="check-grid">
+      <div class="check-card">
+        <span class="check-emoji">✨</span>
+        <span class="check-label">Smooth Surface</span>
+        <span class="check-desc">No more rough texture; the dough looks polished</span>
+      </div>
+      <div class="check-card">
+        <span class="check-emoji">🪟</span>
+        <span class="check-label">Windowpane Test</span>
+        <span class="check-desc">A small piece stretches thin enough to see light through</span>
+      </div>
+      <div class="check-card">
+        <span class="check-emoji">⤴️</span>
+        <span class="check-label">Spring-Back</span>
+        <span class="check-desc">Poke it — the indent fills back in slowly</span>
+      </div>
+    </div>
+
+    <div class="tip chef">
+      <span class="tip-icon">👨‍🍳</span>
+      <div class="tip-content">
+        <span class="tip-label">Pro Tip — Don't Overflour</span>
+        <p class="tip-text">If the dough sticks, scrape it off the counter with a bench scraper before adding more flour. Add flour <strong>1 teaspoon at a time</strong> — too much flour is the single most common reason for dense, dry homemade bread.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <span class="divider-line"></span>
+    <span class="divider-icon">🥖 ⏳ 🌾</span>
+    <span class="divider-line"></span>
+  </div>
+
+  <!-- ═══════════════ STEP 3 — FIRST RISE ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">⏳</span>
+      <h2>Step 3 — First Rise</h2>
+      <span class="time-pill">⏱️ 1–1½ hrs</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">🫙</div>
+          <div class="step-content">
+            <div class="step-num">Action 3.1 · Prepare the Bowl</div>
+            <div class="step-title">Oil &amp; Cover</div>
+            <p class="step-body">Shape the kneaded dough into a smooth ball. Place it in a <strong>lightly oiled bowl</strong>, turning once so all sides are coated. Cover tightly with <strong>plastic wrap or a damp kitchen towel</strong> — this prevents a dry skin from forming.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">🌡️</div>
+          <div class="step-content">
+            <div class="step-num">Action 3.2 · Find a Warm Spot</div>
+            <div class="step-title">Where to Place the Dough</div>
+            <p class="step-body">Place the bowl in a <strong>warm, draft-free location</strong> at <em class="highlight">75–80°F (24–27°C)</em>. The oven with just the light turned on works perfectly. Above the refrigerator is another reliable warm spot.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">📏</div>
+          <div class="step-content">
+            <div class="step-num">Action 3.3 · Wait for the Magic</div>
+            <div class="step-title">Let It Double</div>
+            <p class="step-body">Let the dough rise until it has <strong>doubled in size</strong> — typically 1 to 1½ hours. Cooler kitchens may take 2 hours. Trust the visual signal, not the clock.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Fraunces',serif;font-size:1.1rem;color:var(--crust);margin:20px 0 10px;display:flex;align-items:center;gap:8px;">👁️ Signs of Proper Proofing</h3>
+    <div class="check-grid">
+      <div class="check-card">
+        <span class="check-emoji">⬆️</span>
+        <span class="check-label">Doubled Size</span>
+        <span class="check-desc">Visibly twice the original volume</span>
+      </div>
+      <div class="check-card">
+        <span class="check-emoji">👆</span>
+        <span class="check-label">Poke Test</span>
+        <span class="check-desc">Slow, partial spring-back means perfect</span>
+      </div>
+      <div class="check-card">
+        <span class="check-emoji">🫧</span>
+        <span class="check-label">Visible Bubbles</span>
+        <span class="check-desc">Surface looks pillowy with small air pockets</span>
+      </div>
+    </div>
+
+    <div class="tip idea">
+      <span class="tip-icon">💡</span>
+      <div class="tip-content">
+        <span class="tip-label">The Poke Test Explained</span>
+        <p class="tip-text">Lightly flour your fingertip and poke the dough about ½ inch deep. ⤴️ <strong>Slow spring-back</strong> = perfect proof. ⚡ <strong>Quick spring-back</strong> = needs more time. 🚫 <strong>No spring-back</strong> = over-proofed — bake right away.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STEP 4 — SHAPING ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">🔄</span>
+      <h2>Step 4 — Shaping the Dough</h2>
+      <span class="time-pill">⏱️ 5 min</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">🫳</div>
+          <div class="step-content">
+            <div class="step-num">Action 4.1 · Gentle Release</div>
+            <div class="step-title">Deflate Carefully</div>
+            <p class="step-body">Turn the risen dough onto a lightly floured surface. <strong>Gently press</strong> with the palms of your hands to release the gas. Don't punch aggressively — soft pressure preserves the gluten structure you built.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">⚪</div>
+          <div class="step-content">
+            <div class="step-num">Action 4.2 · Shape the Boule</div>
+            <div class="step-title">A Round Artisan Loaf</div>
+            <p class="step-body">For an artisan boule: pull the edges of the dough toward the center, pinching as you go. Flip it seam-side down. <strong>Cup your hands</strong> around the dough and rotate it on the counter to tighten the surface — this creates the signature taut, smooth top.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">📦</div>
+          <div class="step-content">
+            <div class="step-num">Action 4.3 · Final Placement</div>
+            <div class="step-title">Set on Cornmeal</div>
+            <p class="step-body">Sprinkle a baking sheet with <strong>cornmeal</strong> (prevents sticking and adds rustic texture). Place the shaped loaf <em class="highlight">seam-side down</em> on the cornmeal. The bread will rise upward and outward from here.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip chef">
+      <span class="tip-icon">👨‍🍳</span>
+      <div class="tip-content">
+        <span class="tip-label">Beginner Shaping Tips</span>
+        <p class="tip-text">🎯 <strong>Tension is everything</strong> — the surface of the loaf should feel tight, not loose. 🤲 <strong>Less flour during shaping</strong> — a too-floury surface won't hold tension. ⏱️ <strong>Work quickly</strong> — the longer the dough sits after deflating, the harder it is to shape tightly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STEP 5 — SECOND RISE ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">☁️</span>
+      <h2>Step 5 — Second Rise</h2>
+      <span class="time-pill">⏱️ 30–45 min</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">🧣</div>
+          <div class="step-content">
+            <div class="step-num">Action 5.1 · Cover Loosely</div>
+            <div class="step-title">Tent, Don't Smother</div>
+            <p class="step-body">Cover the shaped loaf <strong>loosely</strong> with a clean kitchen towel or lightly oiled plastic wrap. The dough will expand, so leave plenty of room. Tight covering will deflate the loaf when you lift it.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">⏰</div>
+          <div class="step-content">
+            <div class="step-num">Action 5.2 · Let It Puff</div>
+            <div class="step-title">30 to 45 Minutes</div>
+            <p class="step-body">Let the dough rise until it looks <strong>noticeably puffy</strong> — roughly 1½ times its shaped size. It will NOT double again. Meanwhile, <em class="highlight">begin preheating your oven</em> (see Step 6).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip warn">
+      <span class="tip-icon">⚠️</span>
+      <div class="tip-content">
+        <span class="tip-label">Why the Second Rise Matters</span>
+        <p class="tip-text">The second rise (also called <strong>final proof</strong>) develops flavor and creates the open, airy interior. Skip it and you get dense, gummy bread. Over-prove it and the loaf collapses in the oven. <strong>Watch the dough, not the clock.</strong></p>
+      </div>
+    </div>
+
+    <div class="tip idea">
+      <span class="tip-icon">💡</span>
+      <div class="tip-content">
+        <span class="tip-label">How to Avoid Over-Proofing</span>
+        <p class="tip-text">Check the dough every 10 minutes after the 25-minute mark. The poke test still works: a <strong>slow, partial spring-back</strong> = ready to bake. If the dough doesn't spring back at all, get it into the oven <strong>immediately</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <span class="divider-line"></span>
+    <span class="divider-icon">🔥 🍞 🔥</span>
+    <span class="divider-line"></span>
+  </div>
+
+  <!-- ═══════════════ STEP 6 — BAKING ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">🔥</span>
+      <h2>Step 6 — Baking</h2>
+      <span class="time-pill">⏱️ 35–40 min</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">♨️</div>
+          <div class="step-content">
+            <div class="step-num">Action 6.1 · Preheat Hot</div>
+            <div class="step-title">Oven at <span class="temp-badge">425°F · 220°C</span></div>
+            <p class="step-body">Preheat your oven to <strong>425°F (220°C)</strong> at least <em class="highlight">20–30 minutes</em> before baking. Place a metal baking pan on the bottom rack — this is for steam.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">✂️</div>
+          <div class="step-content">
+            <div class="step-num">Action 6.2 · Score the Top</div>
+            <div class="step-title">A Confident Slash</div>
+            <p class="step-body">Just before baking, use a <strong>sharp knife or razor blade</strong> to make a single deep slash across the top — about ¼ inch deep. This controls where the bread expands and creates that beautiful artisan "ear."</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">💨</div>
+          <div class="step-content">
+            <div class="step-num">Action 6.3 · The Steam Trick</div>
+            <div class="step-title">For a Bakery-Style Crunchy Crust</div>
+            <p class="step-body">Slide the loaf onto the center rack. <strong>Immediately pour 1 cup of hot water</strong> into the empty metal pan below. Quickly close the oven door. The steam blast sets the crust glossy and crackling — exactly like a professional bakery.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">🍞</div>
+          <div class="step-content">
+            <div class="step-num">Action 6.4 · Bake</div>
+            <div class="step-title">35 to 40 Minutes Until Golden</div>
+            <p class="step-body">Bake until the crust is <strong>deep golden brown</strong>, not pale tan. Resist the urge to pull it early — the dark crust = flavor and texture.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip fire">
+      <span class="tip-icon">🔥</span>
+      <div class="tip-content">
+        <span class="tip-label">Secret to Crunchy Bakery-Style Crust</span>
+        <p class="tip-text">🌊 <strong>Steam in the first 10 minutes</strong> is the secret. Professional bakery ovens inject steam to keep the surface elastic while the bread rises (called "oven spring"). Once the bread has expanded, the steam evaporates and the surface caramelizes into that crackling crust. ⚡ <strong>Even better:</strong> bake in a preheated Dutch oven with the lid on for the first 20 minutes, then remove the lid.</p>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Fraunces',serif;font-size:1.1rem;color:var(--crust);margin:20px 0 10px;display:flex;align-items:center;gap:8px;">✅ How to Know It's Done</h3>
+    <div class="check-grid">
+      <div class="check-card">
+        <span class="check-emoji">🎨</span>
+        <span class="check-label">Color Check</span>
+        <span class="check-desc">Deep golden-brown, almost mahogany — never pale</span>
+      </div>
+      <div class="check-card">
+        <span class="check-emoji">🌡️</span>
+        <span class="check-label">Thermometer</span>
+        <span class="check-desc">Center reads 195–205°F (90–96°C)</span>
+      </div>
+      <div class="check-card">
+        <span class="check-emoji">👂</span>
+        <span class="check-label">Tap Test</span>
+        <span class="check-desc">Hollow "thud" when you tap the bottom</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STEP 7 — COOLING ═══════════════ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-icon">❄️</span>
+      <h2>Step 7 — Cooling &amp; Serving</h2>
+      <span class="time-pill">⏱️ at least 30 min</span>
+    </div>
+
+    <div class="step-card">
+      <div class="step-list">
+        <div class="step-item">
+          <div class="step-icon-wrap">🪜</div>
+          <div class="step-content">
+            <div class="step-num">Action 7.1 · Lift to Cooling Rack</div>
+            <div class="step-title">Out of the Pan, onto the Rack</div>
+            <p class="step-body">Immediately transfer the loaf to a <strong>wire cooling rack</strong>. Air must circulate <em class="highlight">around all sides</em>. Leaving bread on a flat surface traps steam and makes the bottom soggy.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">⏰</div>
+          <div class="step-content">
+            <div class="step-num">Action 7.2 · The Hardest Step — Wait</div>
+            <div class="step-title">Cool for 30 Minutes Minimum</div>
+            <p class="step-body">Resist the temptation to slice immediately! Bread <strong>continues cooking</strong> as it cools — the crumb sets, moisture redistributes, and flavor develops. Cutting too early makes the interior gummy and ruins the texture.</p>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-icon-wrap">🔪</div>
+          <div class="step-content">
+            <div class="step-num">Action 7.3 · Slice Properly</div>
+            <div class="step-title">Serrated Knife, Sawing Motion</div>
+            <p class="step-body">Always use a <strong>serrated bread knife</strong>. Slice with a <em class="highlight">gentle sawing motion</em> — never press down. Pressing crushes the soft crumb. Cut slices about ¾-inch thick for ideal toasting and sandwich-making.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip warn">
+      <span class="tip-icon">⏱️</span>
+      <div class="tip-content">
+        <span class="tip-label">Why Cooling Matters</span>
+        <p class="tip-text">Inside a freshly baked loaf, the starches are still gelatinizing and the steam is still settling. A loaf cut at 5 minutes will be <strong>doughy and dense in the middle</strong>. The same loaf at 30 minutes will be perfectly textured. Patience makes a baker.</p>
+      </div>
+    </div>
+
+    <div class="tip chef">
+      <span class="tip-icon">👨‍🍳</span>
+      <div class="tip-content">
+        <span class="tip-label">Serving Suggestions</span>
+        <p class="tip-text">🧈 Salted butter melting into a warm slice · 🫒 Olive oil with cracked pepper · 🍅 Bruschetta with tomato and basil · 🍲 Alongside hearty soups and stews · 🥪 Sandwich rolls for the next day · 🥖 Toasted with avocado and flaky salt.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ YOUTUBE TUTORIALS ═══════════════ -->
+  <section class="yt-section">
+    <div class="yt-head">
+      <span class="yt-icon">🎥</span>
+      <h2>Recommended YouTube Bread Tutorials</h2>
+    </div>
+    <p class="yt-sub">Watch the best beginner-friendly bread videos to see every technique in action. All hand-picked for clarity and quality.</p>
+
+    <div class="yt-grid">
+      <a class="yt-card" href="https://www.youtube.com/watch?v=OZiTD7iQ_0E" target="_blank" rel="noopener">
+        <div class="yt-thumb">▶</div>
+        <div class="yt-body">
+          <span class="yt-tag">Easy Artisan</span>
+          <div class="yt-title">Easy Artisan Bread Recipe</div>
+          <div class="yt-meta">4 ingredients · perfect first loaf</div>
+        </div>
+      </a>
+
+      <a class="yt-card" href="https://www.youtube.com/watch?v=Xw_NgS8iqhU" target="_blank" rel="noopener">
+        <div class="yt-thumb">▶</div>
+        <div class="yt-body">
+          <span class="yt-tag">No-Knead</span>
+          <div class="yt-title">Easy Artisan Bread — No Kneading!</div>
+          <div class="yt-meta">Beginner classic · zero kneading required</div>
+        </div>
+      </a>
+
+      <a class="yt-card" href="https://www.youtube.com/watch?v=q2WYyLoLnJk" target="_blank" rel="noopener">
+        <div class="yt-thumb">▶</div>
+        <div class="yt-body">
+          <span class="yt-tag">Bakery-Style</span>
+          <div class="yt-title">Incredibly Easy &amp; Tasty Artisan Bread</div>
+          <div class="yt-meta">Same-day or overnight rise · crunchy crust</div>
+        </div>
+      </a>
+
+      <a class="yt-card" href="https://www.youtube.com/watch?v=FW3ZcuxxEhw" target="_blank" rel="noopener">
+        <div class="yt-thumb">▶</div>
+        <div class="yt-body">
+          <span class="yt-tag">Best of All</span>
+          <div class="yt-title">Seriously the Best Bread Recipe Ever</div>
+          <div class="yt-meta">Step-by-step with measurements explained</div>
+        </div>
+      </a>
+
+      <a class="yt-card" href="https://www.youtube.com/watch?v=np_GL3u2Oko" target="_blank" rel="noopener">
+        <div class="yt-thumb">▶</div>
+        <div class="yt-body">
+          <span class="yt-tag">Sourdough Intro</span>
+          <div class="yt-title">The Best Beginner Sourdough Tutorial</div>
+          <div class="yt-meta">Once you're confident · level up to sourdough</div>
+        </div>
+      </a>
+
+      <a class="yt-card" href="https://www.youtube.com/watch?v=CTuGXdyrWUo" target="_blank" rel="noopener">
+        <div class="yt-thumb">▶</div>
+        <div class="yt-body">
+          <span class="yt-tag">Dutch Oven</span>
+          <div class="yt-title">Beginner Sourdough on YouTube</div>
+          <div class="yt-meta">Dutch oven method · crusty bakery results</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════ COMMON MISTAKES ═══════════════ -->
+  <section class="mistakes-block">
+    <div class="mistakes-header">
+      <span class="mistakes-header-icon">❌</span>
+      <h2>Common Bread Mistakes</h2>
+    </div>
+    <div class="mistakes-list">
+
+      <div class="mistake-item">
+        <div class="mistake-icon">🩹</div>
+        <div class="mistake-content">
+          <h4>Dough Too Sticky 🫨</h4>
+          <p class="mistake-cause">Beginners panic when dough sticks to fingers and end up adding way too much flour.</p>
+          <div class="mistake-fix"><strong>✅ Fix:</strong> Slightly sticky is correct! Use a bench scraper to handle dough instead of more flour. If it truly puddles, add flour <strong>1 teaspoon at a time</strong> — never by the cup.</div>
+        </div>
+      </div>
+
+      <div class="mistake-item">
+        <div class="mistake-icon">🧱</div>
+        <div class="mistake-content">
+          <h4>Dense, Heavy Bread 😞</h4>
+          <p class="mistake-cause">Usually caused by dead yeast, too much flour, or insufficient kneading.</p>
+          <div class="mistake-fix"><strong>✅ Fix:</strong> Always confirm yeast is foaming before proceeding. Use the windowpane test to check kneading. Weigh flour with a kitchen scale for true accuracy — measuring cups can over-measure by 20%.</div>
+        </div>
+      </div>
+
+      <div class="mistake-item">
+        <div class="mistake-icon">🍞</div>
+        <div class="mistake-content">
+          <h4>Bread Not Crunchy 😕</h4>
+          <p class="mistake-cause">Missing steam, oven not hot enough, or pulling the loaf out too early.</p>
+          <div class="mistake-fix"><strong>✅ Fix:</strong> Use the steam-pan method (1 cup hot water on bottom rack) or bake in a covered Dutch oven for 20 minutes. Preheat oven fully to <strong>425°F</strong>. Bake until <strong>deep golden brown</strong> — pale crust = soft crust.</div>
+        </div>
+      </div>
+
+      <div class="mistake-item">
+        <div class="mistake-icon">📉</div>
+        <div class="mistake-content">
+          <h4>Under-Proofing ⏱️</h4>
+          <p class="mistake-cause">Rushing the rise leaves the gluten under-developed. Result: dense, gummy crumb.</p>
+          <div class="mistake-fix"><strong>✅ Fix:</strong> Use the poke test, not the clock. A slow, partial spring-back means the dough is properly proofed. Cooler kitchens may need 2+ hours for the first rise.</div>
+        </div>
+      </div>
+
+      <div class="mistake-item">
+        <div class="mistake-icon">🎈</div>
+        <div class="mistake-content">
+          <h4>Over-Proofing 💨</h4>
+          <p class="mistake-cause">Letting the dough rise too long collapses the gluten structure. The loaf flattens or deflates in the oven.</p>
+          <div class="mistake-fix"><strong>✅ Fix:</strong> Check every 10 minutes after the minimum rise time. If the dough doesn't spring back at all when poked, get it into the oven <strong>immediately</strong> — don't wait one more minute.</div>
+        </div>
+      </div>
+
+      <div class="mistake-item">
+        <div class="mistake-icon">🔪</div>
+        <div class="mistake-content">
+          <h4>Cutting Bread Too Early 😭</h4>
+          <p class="mistake-cause">The number one rookie mistake. Hot bread has gummy starches that haven't set yet.</p>
+          <div class="mistake-fix"><strong>✅ Fix:</strong> Set a timer for 30 minutes minimum. Cool on a wire rack so steam escapes from all sides. The wait is the final step of baking — not optional. Trust us, it is worth it.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ CLOSING ═══════════════ -->
+  <div class="closing">
+    <div class="closing-inner">
+      <span class="closing-emoji">🍞✨</span>
+      <p class="closing-quote">"The first loaf is never perfect.<br>The <strong>tenth</strong> is the one you'll be proud of."</p>
+      <div class="closing-sub">
+        <span>🌾 Store wrapped in cloth 2–3 days</span>
+        <span>•</span>
+        <span>❄️ Freeze sliced up to 3 months</span>
+        <span>•</span>
+        <span>🔥 Refresh at 350°F for 5 min</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
